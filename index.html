@@ -32,8 +32,6 @@ nav a{text-decoration:none}nav a:hover{text-decoration:underline}
 h2{font-size:1.55rem;font-weight:600;line-height:1.3;margin:2.9rem 0 .8rem}
 h3{font-size:1.125rem;font-weight:600;margin:1.4rem 0 .4rem}
 #about h2{margin-top:0}
-.about{display:grid;grid-template-columns:1fr 11.5rem;gap:2.25rem;align-items:start}
-.about img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 12%;display:block}
 p+p{margin-top:.95rem}
 .links{margin-top:1rem}
 .rows>div{display:grid;grid-template-columns:8.5rem 1fr;gap:1.25rem;padding:.4rem 0}
@@ -41,24 +39,24 @@ dt{color:var(--soft)}
 ul+p,dl+p{margin-top:.85rem}.topics li,.plain li{padding:.35rem 0}
 .pubs li{padding:.4rem 0 .4rem 1.75rem;text-indent:-1.75rem;overflow-wrap:anywhere}
 footer{margin-top:3rem;padding-top:.8rem;border-top:1px solid var(--line);color:var(--soft);font-size:1rem}
-@media(max-width:640px){body{padding-top:1.5rem}.about{grid-template-columns:1fr;gap:1.2rem}.about img{width:9.5rem;grid-row:1}.rows>div{grid-template-columns:1fr;gap:0;padding:.55rem 0}}
+@media(max-width:640px){body{padding-top:1.5rem}.rows>div{grid-template-columns:1fr;gap:0;padding:.55rem 0}}
 @media print{nav{display:none}}
+.mid{text-align:center}.mid img{width:12.25rem;height:12.25rem;border-radius:50%;object-fit:cover;object-position:50% 17%;border:1px solid var(--line);margin-bottom:.45rem}.mid .links,nav ul{justify-content:center}.mid .links{margin-top:.6rem}#about h2{margin-top:0}
+body{padding-top:1.4rem}@media(max-width:640px){.mid img{width:10rem;height:10rem}}
 </style>
 </head>
 <body>
 <header>
-<h1>Taiwo Michael Ayeni</h1>
+<div class="mid"><img src="assets/taiwo-ayeni.jpg" width="760" height="1140" alt="Portrait of Taiwo Michael Ayeni"><h1>Taiwo Michael Ayeni</h1>
 <p class="pos">Biostatistician and Statistical Methodologist<br>Department of Mathematics and Statistics, Georgia State University</p>
+<ul class="links"><li><a class="mail" href="#contact">Email</a></li><li><a href="https://scholar.google.com/citations?user=FIlAT50AAAAJ&amp;hl=en">Google Scholar</a></li><li><a href="https://orcid.org/0000-0002-6823-1417">ORCID</a></li><li><a href="https://www.researchgate.net/profile/Taiwo-Ayeni-2">ResearchGate</a></li><li><a href="https://github.com/ayeni-T">GitHub</a></li><li><a href="https://www.linkedin.com/in/taiwo-ayeni-a0b020171/">LinkedIn</a></li></ul></div>
 <nav aria-label="Main"><ul><li><a href="#about">About</a></li><li><a href="#research">Research</a></li><li><a href="#publications">Publications</a></li><li><a href="#teaching">Teaching</a></li><li><a href="#presentations">Presentations</a></li><li><a href="Ayeni_Taiwo_CV.pdf">CV</a></li><li><a href="#contact">Contact</a></li></ul></nav>
 </header>
 <main>
 <section id="about"><h2>About me</h2>
-<div class="about"><div>
-<p>I am a graduate researcher in the Department of Mathematics and Statistics at Georgia State University, where I am pursuing an M.S. in Applied Statistics with a concentration in Biostatistics under the supervision of <a href="https://cas.gsu.edu/profile/yichuan-zhao/">Prof. Yichuan Zhao</a>. My current thesis develops profile empirical likelihood methods for comparing survival quantiles between two groups under stratified Cox models.</p>
-<p>Prior to joining Georgia State University, I earned a Master of Professional Studies in Analytics, with a concentration in Statistical Modeling, from Northeastern University in Toronto, Canada. I also hold an M.Sc. and a B.Sc. in Statistics from Ekiti State University, Nigeria, where I served as an Assistant Lecturer, teaching undergraduate statistics courses and supervising student research projects.</p>
-<p>My research focuses on the development and application of statistical methods for survival analysis, clinical trials and biomedical studies. It combines statistical theory with computation and is motivated by problems in oncology, epidemiology and public health.</p>
-</div><img src="assets/taiwo-ayeni.jpg" width="760" height="1140" alt="Portrait of Taiwo Michael Ayeni"></div>
-<ul class="links"><li><a class="mail" href="#contact">Email</a></li><li><a href="https://scholar.google.com/citations?user=FIlAT50AAAAJ&amp;hl=en">Google Scholar</a></li><li><a href="https://orcid.org/0000-0002-6823-1417">ORCID</a></li><li><a href="https://www.researchgate.net/profile/Taiwo-Ayeni-2">ResearchGate</a></li><li><a href="https://github.com/ayeni-T">GitHub</a></li><li><a href="https://www.linkedin.com/in/taiwo-ayeni-a0b020171/">LinkedIn</a></li></ul>
+<p>I am a graduate researcher in the Department of Mathematics and Statistics at Georgia State University, where I am pursuing an M.S. in Applied Statistics with a concentration in Biostatistics under the supervision of <a href="https://cas.gsu.edu/profile/yichuan-zhao/">Prof. Yichuan Zhao</a>. My current thesis focuses on developing profile empirical likelihood methods for comparing survival quantiles between two groups under stratified Cox models.</p>
+<p>Prior to joining Georgia State University, I earned a Master of Professional Studies in Analytics, with a concentration in Statistical Modeling, from Northeastern University in Toronto, Canada. I also hold an M.Sc. and a B.Sc. in Statistics from Ekiti State University, Nigeria, where I previously served as an Assistant Lecturer, teaching undergraduate statistics courses and supervising student research projects.</p>
+<p>My research focuses on the development and application of statistical methods for survival analysis, clinical trials and biomedical studies, integrating statistical theory and computational methods to address problems in oncology, epidemiology and public health.</p>
 </section>
 <section id="research"><h2>Research</h2>
 <p>My research interests include survival analysis, clinical trial methodology, empirical likelihood, semiparametric and Bayesian inference, statistical distribution theory, and statistical computing. My current research covers the following areas.</p>
